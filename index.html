@@ -1,1 +1,181 @@
-gishjzçàezngiah!feàgàzsdbiov
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bleuets de Guilers Basket</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f4f6f8;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, #0b3c5d, #1f6fa8);
+      color: white;
+      padding: 30px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin-top: 8px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+    nav {
+      background-color: #0b3c5d;
+      display: flex;
+      gap: 20px;
+      padding: 12px 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section h2 {
+      border-left: 5px solid #1f6fa8;
+      padding-left: 12px;
+      margin-bottom: 20px;
+      font-size: 1.6rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    .card h3 {
+      margin-top: 0;
+      font-size: 1.2rem;
+      color: #0b3c5d;
+    }
+    .score {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .win { color: #1a7f37; }
+    .lose { color: #c62828; }
+    .team-list li {
+      margin-bottom: 8px;
+    }
+    footer {
+      background-color: #0b3c5d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bleuets de Guilers Basket</h1>
+    <p>Actualités, résultats et vie sportive du club</p>
+  </header>
+
+  <nav>
+    <a href="#actus">Actualités</a>
+    <a href="#resultats">Résultats</a>
+    <a href="#equipes">Équipes</a>
+    <a href="#agenda">Agenda</a>
+  </nav>
+
+  <main class="container">
+
+    <section class="section" id="actus">
+      <h2>Dernières actualités</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Victoire à domicile !</h3>
+          <p>Nos Seniors remportent un match intense devant un public en feu. Bravo à toute l’équipe !</p>
+        </div>
+        <div class="card">
+          <h3>Plateau U11 réussi</h3>
+          <p>Une belle matinée de basket pour nos plus jeunes avec un excellent état d’esprit.</p>
+        </div>
+        <div class="card">
+          <h3>Nouvelle recrue</h3>
+          <p>Le club accueille un nouvel entraîneur adjoint pour renforcer l’encadrement sportif.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="resultats">
+      <h2>Derniers résultats</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Seniors A</h3>
+          <p>Bleuets de Guilers vs ABC Basket</p>
+          <div class="score win">78 - 65</div>
+        </div>
+        <div class="card">
+          <h3>U15</h3>
+          <p>CTC Kornog vs Stade Brestois</p>
+          <div class="score lose">52 - 60</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipes">
+      <h2>Nos équipes</h2>
+      <div class="card">
+        <ul class="team-list">
+          <li>U9 – Découverte</li>
+          <li>U11 – Mini-basket</li>
+          <li>U13 – CTC Kornog</li>
+          <li>U15 – CTC Kornog</li>
+          <li>U18</li>
+          <li>Seniors</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <h2>Prochains matchs</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Seniors</h3>
+          <p>Samedi 15 mars – 20h30</p>
+          <p>Gymnase de Guilers</p>
+        </div>
+        <div class="card">
+          <h3>U13</h3>
+          <p>Dimanche 16 mars – 10h00</p>
+          <p>Salle municipale</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 – Bleuets de Guilers Basket | Page sportive du club
+  </footer>
+
+</body>
+</html>
+
